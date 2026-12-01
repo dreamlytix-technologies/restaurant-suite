@@ -49,3 +49,11 @@ Per the user, API work is paused until the UI is complete. Website now runs on b
    20-way concurrent booking test) and re-check the website against the real API.
 2. Android: Expo / React Native chosen; APK via EAS or Android Studio after sign-off.
 3. Phase 6 reports API + charts; Phase 7 CI, monitoring, backups.
+
+## 2026-12-01 — code pushed to GitHub
+
+- Repo: https://github.com/dreamlytix-technologies/restaurant-suite (branch `main`).
+- Commit `95898ef` "Add restaurant suite: website, staff app, API and shared package" on top of GitHub's `a6792a5 Initial commit`. Kept GitHub's MIT `LICENSE`; the one-line README was replaced by the project README.
+- 127 files. Not committed (ignored): `node_modules/`, `.next/`, `.expo/`, real `apps/api/.env` and `apps/web/.env.local`, native `android/`/`ios/` folders, APK/keystore files, `desktop.ini`.
+- Checked before pushing: `.env.example` files hold placeholders only; no MongoDB passwords, API keys or tokens in the committed files.
+- Added `.gitattributes` (LF line endings) and extended `.gitignore` for Expo, builds and OS files.
