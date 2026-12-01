@@ -1,0 +1,22 @@
+{
+  "name": "restaurant-os",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Restaurant operating system: public website, staff Android app and shared backend",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev -w @restaurant-os/api",
+    "dev:web": "npm run dev -w @restaurant-os/web",
+    "build": "npm run build -w @restaurant-os/api && npm run build -w @restaurant-os/web",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "seed": "npm run seed -w @restaurant-os/api",
+    "dev:staff": "npm run web -w @restaurant-os/staff"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

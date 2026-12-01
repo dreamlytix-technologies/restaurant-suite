@@ -1,0 +1,146 @@
+{
+  "id": "4b43b0aee35624cd95b91018",
+  "slug": "saffron-ember",
+  "name": "Saffron & Ember",
+  "tagline": "Modern Indian kitchen · charcoal, spice and slow fires",
+  "description": "A neighbourhood dining room where regional Indian recipes meet the open flame. Our tandoor burns from noon, our biryani is sealed in dum handi, and every masala is ground in-house each morning.",
+  "heroImageUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=75",
+  "cuisine": [
+    "North Indian",
+    "Mughlai",
+    "Bengali",
+    "Tandoor"
+  ],
+  "address": {
+    "line1": "12 Lake View Road, Ballygunge",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "postalCode": "700019",
+    "country": "India"
+  },
+  "geo": {
+    "lat": 22.5245,
+    "lng": 88.3639
+  },
+  "phone": "+91 33 4000 1234",
+  "email": "reservations@saffron-ember.example",
+  "whatsapp": "+91 90000 12345",
+  "social": {
+    "instagram": "https://instagram.com/",
+    "facebook": "https://facebook.com/"
+  },
+  "timezone": "Asia/Kolkata",
+  "currency": "INR",
+  "openingHours": [
+    {
+      "day": 0,
+      "closed": false,
+      "periods": [
+        {
+          "open": "12:00",
+          "close": "16:00"
+        },
+        {
+          "open": "19:00",
+          "close": "23:30"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "closed": true,
+      "periods": []
+    },
+    {
+      "day": 2,
+      "closed": false,
+      "periods": [
+        {
+          "open": "12:00",
+          "close": "15:30"
+        },
+        {
+          "open": "19:00",
+          "close": "23:30"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "closed": false,
+      "periods": [
+        {
+          "open": "12:00",
+          "close": "15:30"
+        },
+        {
+          "open": "19:00",
+          "close": "23:30"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "closed": false,
+      "periods": [
+        {
+          "open": "12:00",
+          "close": "15:30"
+        },
+        {
+          "open": "19:00",
+          "close": "23:30"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "closed": false,
+      "periods": [
+        {
+          "open": "12:00",
+          "close": "15:30"
+        },
+        {
+          "open": "19:00",
+          "close": "23:45"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "closed": false,
+      "periods": [
+        {
+          "open": "12:00",
+          "close": "16:00"
+        },
+        {
+          "open": "19:00",
+          "close": "23:45"
+        }
+      ]
+    }
+  ],
+  "holidays": [
+    {
+      "date": "2026-12-25",
+      "reason": "Closed for Christmas Day"
+    }
+  ],
+  "reservation": {
+    "maxGuests": 12,
+    "maxAdvanceDays": 3,
+    "durationMinutes": 90
+  },
+  "rules": {
+    "slotIntervalMinutes": 30,
+    "durationMinutes": 90,
+    "bufferMinutes": 15,
+    "minAdvanceMinutes": 60,
+    "maxAdvanceDays": 3,
+    "maxGuests": 12,
+    "holdWindowMinutes": 45,
+    "autoConfirm": true
+  }
+}

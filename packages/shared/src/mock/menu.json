@@ -1,0 +1,422 @@
+[
+  {
+    "id": "72c57ea9bc6ac1c1243c7e3a",
+    "name": "Small Plates",
+    "description": "To share, or not.",
+    "items": [
+      {
+        "id": "0aa83a90a11a8be08f7af31e",
+        "name": "Samosa Chaat",
+        "description": "Crushed Punjabi samosa, chickpeas, tamarind, yoghurt, sev.",
+        "price": 24500,
+        "imageUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=1200&q=75",
+        "isVeg": true,
+        "spiceLevel": 1,
+        "isAvailable": true,
+        "isFeatured": false,
+        "tags": [
+          "street food"
+        ],
+        "addOns": []
+      },
+      {
+        "id": "4da8732c09b8e8acf9b29e3b",
+        "name": "Paneer Tikka",
+        "description": "Malai-marinated cottage cheese, charred peppers and onion, mint chutney.",
+        "price": 36500,
+        "imageUrl": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=1200&q=75",
+        "isVeg": true,
+        "spiceLevel": 1,
+        "isAvailable": true,
+        "isFeatured": true,
+        "tags": [],
+        "addOns": []
+      },
+      {
+        "id": "46e83da6bc9d645360ee46ff",
+        "name": "Pav Bhaji",
+        "description": "Buttery Mumbai vegetable mash, toasted pav, raw onion, lime.",
+        "price": 22500,
+        "imageUrl": "https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=1200&q=75",
+        "isVeg": true,
+        "spiceLevel": 2,
+        "isAvailable": true,
+        "isFeatured": false,
+        "tags": [
+          "street food"
+        ],
+        "addOns": []
+      },
+      {
+        "id": "8fa827e78512702ac7b6ee28",
+        "name": "Tandoori Chicken (Half)",
+        "description": "Overnight-marinated, kashmiri chilli, smoked over charcoal.",
+        "price": 44500,
+        "imageUrl": "https://images.unsplash.com/photo-1617692855027-33b14f061079?auto=format&fit=crop&w=1200&q=75",
+        "isVeg": false,
+        "spiceLevel": 2,
+        "isAvailable": true,
+        "isFeatured": true,
+        "tags": [],
+        "addOns": []
+      },
+      {
+        "id": "a36a5605901bc4a83a946201",
+        "name": "Chicken Tikka",
+        "description": "Boneless thigh, hung-curd marinade, charred in the tandoor.",
+        "price": 41500,
+        "imageUrl": "https://images.unsplash.com/photo-1628294895950-9805252327bc?auto=format&fit=crop&w=1200&q=75",
+        "isVeg": false,
+        "spiceLevel": 2,
+        "isAvailable": true,
+        "isFeatured": false,
+        "tags": [],
+        "addOns": []
+      },
+      {
+        "id": "f9538a9dfb2c2794ed050365",
+        "name": "Mutton Seekh Kebab",
+        "description": "Hand-minced goat, ginger, green chilli, cooked on the skewer.",
+        "price": 47500,
+        "imageUrl": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=1200&q=75",
+        "isVeg": false,
+        "spiceLevel": 2,
+        "isAvailable": true,
+        "isFeatured": false,
+        "tags": [],
+        "addOns": []
+      }
+    ]
+  },
+  {
+    "id": "92e89b83ed8fcfa701b6851d",
+    "name": "Curries",
+    "description": "Slow-cooked gravies, best with bread or rice.",
+    "items": [
+      {
+        "id": "4706df43444abb0c74c14518",
+        "name": "Butter Chicken",
+        "description": "Tandoor chicken in a tomato-butter makhani, finished with kasuri methi.",
+        "price": 48500,
+        "imageUrl": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=1200&q=75",
+        "isVeg": false,
+        "spiceLevel": 1,
+        "isAvailable": true,
+        "isFeatured": true,
+        "tags": [],
+        "addOns": [
+          {
+            "id": "ec27c859e0e4d63d9ea40ca2",
+            "name": "Extra butter",
+            "price": 4000
+          }
+        ]
+      },
+      {
+        "id": "0545c0b8ac98900d205947ca",
+        "name": "Paneer Butter Masala",
+        "description": "Soft paneer, silky tomato and cashew gravy.",
+        "price": 39500,
+        "imageUrl": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=1200&q=75",
+        "isVeg": true,
+        "spiceLevel": 1,
+        "isAvailable": true,
+        "isFeatured": false,
+        "tags": [],
+        "addOns": []
+      },
+      {
+        "id": "3c1382d8f8bed8042bd59840",
+        "name": "Chicken Tikka Masala",
+        "description": "Charred tikka folded into a smoky onion-tomato masala.",
+        "price": 46500,
+        "imageUrl": "https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?auto=format&fit=crop&w=1200&q=75",
+        "isVeg": false,
+        "spiceLevel": 2,
+        "isAvailable": true,
+        "isFeatured": false,
+        "tags": [],
+        "addOns": []
+      },
+      {
+        "id": "bd32178f8d26cc9f11b66de9",
+        "name": "Dal Makhani",
+        "description": "Black lentils simmered overnight on the tandoor embers.",
+        "price": 32500,
+        "imageUrl": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=1200&q=75",
+        "isVeg": true,
+        "spiceLevel": 0,
+        "isAvailable": true,
+        "isFeatured": true,
+        "tags": [],
+        "addOns": []
+      },
+      {
+        "id": "9563a1740db4d10a328a029e",
+        "name": "Kosha Mangsho",
+        "description": "Bengali slow-braised mutton, caramelised onions, mustard oil.",
+        "price": 59500,
+        "imageUrl": "https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=1200&q=75",
+        "isVeg": false,
+        "spiceLevel": 3,
+        "isAvailable": true,
+        "isFeatured": false,
+        "tags": [],
+        "addOns": []
+      },
+      {
+        "id": "a7743af54d4bb4d4de5873c5",
+        "name": "Chingri Malai Curry",
+        "description": "Tiger prawns in coconut milk with whole garam masala.",
+        "price": 64500,
+        "imageUrl": "https://images.unsplash.com/photo-1574484284002-952d92456975?auto=format&fit=crop&w=1200&q=75",
+        "isVeg": false,
+        "spiceLevel": 1,
+        "isAvailable": true,
+        "isFeatured": false,
+        "tags": [],
+        "addOns": []
+      }
+    ]
+  },
+  {
+    "id": "d87687d6bae33401a935ac0d",
+    "name": "Biryani, Rice & Thali",
+    "description": "Sealed and finished on dum.",
+    "items": [
+      {
+        "id": "022ae90e9adfc9b111af8578",
+        "name": "Chicken Biryani",
+        "description": "Kolkata-style with potato and egg, saffron, kewra.",
+        "price": 32500,
+        "imageUrl": "https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&w=1200&q=75",
+        "isVeg": false,
+        "spiceLevel": 2,
+        "isAvailable": true,
+        "isFeatured": true,
+        "tags": [],
+        "addOns": [
+          {
+            "id": "728d8f9a1f015836b54ed6b3",
+            "name": "Extra potato",
+            "price": 3000
+          },
+          {
+            "id": "8af5f9c2ad96957dc24efb97",
+            "name": "Extra egg",
+            "price": 3000
+          }
+        ]
+      },
+      {
+        "id": "f8b4b60d52ba8c521482eff6",
+        "name": "Mutton Biryani",
+        "description": "Slow-cooked goat on the bone, layered with aged basmati.",
+        "price": 44500,
+        "imageUrl": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=1200&q=75",
+        "isVeg": false,
+        "spiceLevel": 2,
+        "isAvailable": true,
+        "isFeatured": false,
+        "tags": [],
+        "addOns": []
+      },
+      {
+        "id": "6182d6a775efee1bb21ecf2f",
+        "name": "Hyderabadi Veg Biryani",
+        "description": "Seasonal vegetables, fried onions, mint and saffron.",
+        "price": 29500,
+        "imageUrl": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=1200&q=75",
+        "isVeg": true,
+        "spiceLevel": 2,
+        "isAvailable": true,
+        "isFeatured": false,
+        "tags": [],
+        "addOns": []
+      },
+      {
+        "id": "cb70f053cb05ce5ec8d39f6a",
+        "name": "Saffron Pulao",
+        "description": "Fragrant basmati, whole spices, saffron, served with raita.",
+        "price": 24500,
+        "imageUrl": "https://images.unsplash.com/photo-1642821373181-696a54913e93?auto=format&fit=crop&w=1200&q=75",
+        "isVeg": true,
+        "spiceLevel": 0,
+        "isAvailable": true,
+        "isFeatured": false,
+        "tags": [],
+        "addOns": []
+      },
+      {
+        "id": "928d81e073ce768dc7a23076",
+        "name": "Bengali Thali",
+        "description": "Rice, dal, shukto, begun bhaja, fish or paneer curry and chutney on a banana leaf.",
+        "price": 54500,
+        "imageUrl": "https://images.unsplash.com/photo-1625398407796-82650a8c135f?auto=format&fit=crop&w=1200&q=75",
+        "isVeg": false,
+        "spiceLevel": 1,
+        "isAvailable": true,
+        "isFeatured": true,
+        "tags": [],
+        "addOns": []
+      }
+    ]
+  },
+  {
+    "id": "743c16edaa015c2711cd271b",
+    "name": "Breads",
+    "description": "From the tandoor, to your table in under a minute.",
+    "items": [
+      {
+        "id": "71ae8f76c4cacd9ce3554235",
+        "name": "Butter Naan",
+        "description": "Leavened, blistered, brushed with butter.",
+        "price": 6000,
+        "imageUrl": "https://images.unsplash.com/photo-1567337710282-00832b415979?auto=format&fit=crop&w=1200&q=75",
+        "isVeg": true,
+        "spiceLevel": 0,
+        "isAvailable": true,
+        "isFeatured": false,
+        "tags": [],
+        "addOns": []
+      },
+      {
+        "id": "b2908f4b57578b00ec1be001",
+        "name": "Garlic Naan",
+        "description": "Roasted garlic and coriander.",
+        "price": 7500,
+        "isVeg": true,
+        "spiceLevel": 0,
+        "isAvailable": true,
+        "isFeatured": false,
+        "tags": [],
+        "addOns": []
+      },
+      {
+        "id": "d79ca853f9287aff4c0bd866",
+        "name": "Laccha Paratha",
+        "description": "Flaky, layered whole-wheat bread.",
+        "price": 7000,
+        "isVeg": true,
+        "spiceLevel": 0,
+        "isAvailable": true,
+        "isFeatured": false,
+        "tags": [],
+        "addOns": []
+      }
+    ]
+  },
+  {
+    "id": "66ea83dd5375f75118335d2b",
+    "name": "Desserts",
+    "description": "Something sweet to finish.",
+    "items": [
+      {
+        "id": "b64fb4e3abf055f4091f52b4",
+        "name": "Rose Phirni",
+        "description": "Chilled ground-rice pudding, rose, cardamom, fresh berries.",
+        "price": 17500,
+        "imageUrl": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1200&q=75",
+        "isVeg": true,
+        "spiceLevel": 0,
+        "isAvailable": true,
+        "isFeatured": false,
+        "tags": [],
+        "addOns": []
+      },
+      {
+        "id": "bf85b43f71baab7025709496",
+        "name": "Gulab Jamun",
+        "description": "Warm milk dumplings in rose-cardamom syrup.",
+        "price": 16500,
+        "isVeg": true,
+        "spiceLevel": 0,
+        "isAvailable": true,
+        "isFeatured": false,
+        "tags": [],
+        "addOns": []
+      },
+      {
+        "id": "d6151e2d828eab3092e65db0",
+        "name": "Mishti Doi",
+        "description": "Bengali caramelised sweet yoghurt set in clay.",
+        "price": 14500,
+        "isVeg": true,
+        "spiceLevel": 0,
+        "isAvailable": true,
+        "isFeatured": false,
+        "tags": [],
+        "addOns": []
+      }
+    ]
+  },
+  {
+    "id": "0c96179df5834759b90ee5cb",
+    "name": "Drinks",
+    "description": "Coolers, lassi and soft drinks.",
+    "items": [
+      {
+        "id": "ef25126498ef0690a20d1450",
+        "name": "Kokum Spritz",
+        "description": "Kokum, ginger, lime and soda — our house mocktail.",
+        "price": 19500,
+        "imageUrl": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=1200&q=75",
+        "isVeg": true,
+        "spiceLevel": 0,
+        "isAvailable": true,
+        "isFeatured": false,
+        "tags": [],
+        "addOns": []
+      },
+      {
+        "id": "6398bdad0dd2d1abec773394",
+        "name": "Fresh Lime Soda",
+        "description": "Sweet, salted or mixed.",
+        "price": 11000,
+        "imageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=1200&q=75",
+        "isVeg": true,
+        "spiceLevel": 0,
+        "isAvailable": true,
+        "isFeatured": false,
+        "tags": [],
+        "addOns": []
+      },
+      {
+        "id": "1e5251651a12cfb0cbafe03d",
+        "name": "Mango Lassi",
+        "description": "Alphonso mango, thick yoghurt.",
+        "price": 16500,
+        "isVeg": true,
+        "spiceLevel": 0,
+        "isAvailable": true,
+        "isFeatured": false,
+        "tags": [],
+        "addOns": []
+      },
+      {
+        "id": "a9c257195a43d2c0045cb831",
+        "name": "Masala Chaas",
+        "description": "Spiced buttermilk with roasted cumin.",
+        "price": 9500,
+        "isVeg": true,
+        "spiceLevel": 0,
+        "isAvailable": true,
+        "isFeatured": false,
+        "tags": [],
+        "addOns": []
+      },
+      {
+        "id": "b9d26bb69f638a1c55025e1f",
+        "name": "Coke",
+        "description": "300 ml.",
+        "price": 7000,
+        "isVeg": true,
+        "spiceLevel": 0,
+        "isAvailable": true,
+        "isFeatured": false,
+        "tags": [],
+        "addOns": []
+      }
+    ]
+  }
+]

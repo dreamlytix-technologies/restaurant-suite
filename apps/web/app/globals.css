@@ -1,0 +1,230 @@
+@import 'tailwindcss';
+
+/* Saffron & Ember — warm charcoal, ivory, saffron and ember accents */
+@theme {
+  --color-ink: #120f0c;
+  --color-ink-2: #1b1713;
+  --color-ink-3: #262019;
+  --color-line: #3a3128;
+  --color-ivory: #f5eee3;
+  --color-sand: #cbbfae;
+  --color-muted: #9a8e7e;
+  --color-saffron: #e3a63f;
+  --color-saffron-2: #f0bd62;
+  --color-ember: #c4542d;
+  --color-leaf: #6f9a5b;
+  --color-danger: #e0715a;
+
+  --font-display: var(--font-cormorant), 'Cormorant Garamond', Georgia, serif;
+  --font-sans: var(--font-manrope), 'Manrope', system-ui, sans-serif;
+  --font-cal: var(--font-jost), 'Jost', 'Futura', system-ui, sans-serif;
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-rise: rise 0.9s var(--ease-out-soft) both;
+  --animate-fade: fade 1.2s ease both;
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(18px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+}
+
+/*
+ * Light theme: same tokens, warm paper palette. Set on <html data-theme="light"> by the theme switch.
+ * `.theme-dark` pins a block (photo hero, header over the hero, dark promo card) to the dark palette.
+ */
+:root[data-theme='light'] {
+  --color-ink: #faf6ef;
+  --color-ink-2: #f2ebdf;
+  --color-ink-3: #e8dfcf;
+  --color-line: #ddd1bd;
+  --color-ivory: #1f1914;
+  --color-sand: #5a4f43;
+  --color-muted: #857a6b;
+  --color-saffron: #b5760f;
+  --color-saffron-2: #9c650b;
+  --color-ember: #b44a25;
+  --color-leaf: #4f7a3d;
+  --color-danger: #c0412a;
+  color-scheme: light;
+}
+:root[data-theme='light'] .theme-dark,
+.theme-dark {
+  --color-ink: #120f0c;
+  --color-ink-2: #1b1713;
+  --color-ink-3: #262019;
+  --color-line: #3a3128;
+  --color-ivory: #f5eee3;
+  --color-sand: #cbbfae;
+  --color-muted: #9a8e7e;
+  --color-saffron: #e3a63f;
+  --color-saffron-2: #f0bd62;
+  color-scheme: dark;
+}
+:root[data-theme='light'] .map-frame {
+  filter: grayscale(0.3);
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background: var(--color-ink);
+    color: var(--color-ivory);
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    font-family: var(--font-sans);
+    font-feature-settings: 'ss01', 'cv11';
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection {
+    background: var(--color-saffron);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-saffron);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  html,
+  body {
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+}
+
+@layer components {
+  .eyebrow {
+    font-size: 0.72rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--color-saffron);
+    font-weight: 600;
+  }
+  .display {
+    font-family: var(--font-display);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    line-height: 1.02;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    min-height: 3rem;
+    padding: 0 1.6rem;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 0.01em;
+    transition: background-color 0.25s, color 0.25s, border-color 0.25s, transform 0.25s var(--ease-out-soft);
+  }
+  .btn:active {
+    transform: scale(0.98);
+  }
+  .btn-primary {
+    background: var(--color-saffron);
+    color: var(--color-ink);
+  }
+  .btn-primary:hover {
+    background: var(--color-saffron-2);
+  }
+  .btn-primary:disabled {
+    background: var(--color-ink-3);
+    color: var(--color-muted);
+    cursor: not-allowed;
+  }
+  .btn-ghost {
+    border: 1px solid color-mix(in oklab, var(--color-ivory) 35%, transparent);
+    color: var(--color-ivory);
+  }
+  .btn-ghost:hover {
+    border-color: var(--color-ivory);
+    background: color-mix(in oklab, var(--color-ivory) 8%, transparent);
+  }
+  .field {
+    width: 100%;
+    min-height: 2.6rem;
+    border-radius: 12px;
+    background: var(--color-ink-2);
+    border: 1px solid var(--color-line);
+    padding: 0.5rem 0.875rem;
+    /* 16px on phones so iOS doesn't zoom in on focus; smaller on larger screens */
+    font-size: 1rem;
+    line-height: 1.4;
+    color: var(--color-ivory);
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  @media (min-width: 640px) {
+    .field {
+      font-size: 0.875rem;
+    }
+  }
+  .field::placeholder {
+    color: var(--color-muted);
+  }
+  .field:focus {
+    outline: none;
+    border-color: var(--color-saffron);
+    box-shadow: 0 0 0 3px color-mix(in oklab, var(--color-saffron) 25%, transparent);
+  }
+  .field[aria-invalid='true'] {
+    border-color: var(--color-danger);
+  }
+  .card {
+    background: var(--color-ink-2);
+    border: 1px solid var(--color-line);
+    border-radius: 24px;
+  }
+  .grain {
+    position: relative;
+    isolation: isolate;
+  }
+  .grain::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.05;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  .reveal {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity 0.9s var(--ease-out-soft), transform 0.9s var(--ease-out-soft);
+  }
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}

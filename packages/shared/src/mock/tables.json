@@ -1,0 +1,114 @@
+[
+  {
+    "id": "69fdffc39da77c1d16f18e03",
+    "number": "T01",
+    "capacity": 2,
+    "minCapacity": 1,
+    "location": "Window"
+  },
+  {
+    "id": "a66a06834d59bb2a402f370c",
+    "number": "T02",
+    "capacity": 2,
+    "minCapacity": 1,
+    "location": "Window"
+  },
+  {
+    "id": "1febff016acfdbf0e4bf1055",
+    "number": "T03",
+    "capacity": 2,
+    "minCapacity": 1,
+    "location": "Window"
+  },
+  {
+    "id": "55c2ca097bdeccc9338594cd",
+    "number": "T04",
+    "capacity": 2,
+    "minCapacity": 1,
+    "location": "Window"
+  },
+  {
+    "id": "44be7daa5154b98a56bbe782",
+    "number": "T05",
+    "capacity": 4,
+    "minCapacity": 2,
+    "location": "Main Hall"
+  },
+  {
+    "id": "16a3fb2d76af0695ecfa2a1c",
+    "number": "T06",
+    "capacity": 4,
+    "minCapacity": 2,
+    "location": "Main Hall"
+  },
+  {
+    "id": "c1fa4d7b871a554fe96e7cf5",
+    "number": "T07",
+    "capacity": 4,
+    "minCapacity": 2,
+    "location": "Main Hall"
+  },
+  {
+    "id": "fd9c54b77a359a57c8842cc8",
+    "number": "T08",
+    "capacity": 4,
+    "minCapacity": 2,
+    "location": "Main Hall"
+  },
+  {
+    "id": "13fe929b2f89bae14df495f3",
+    "number": "T09",
+    "capacity": 4,
+    "minCapacity": 2,
+    "location": "Main Hall"
+  },
+  {
+    "id": "436b2a487be358c121257e40",
+    "number": "T10",
+    "capacity": 4,
+    "minCapacity": 2,
+    "location": "Main Hall"
+  },
+  {
+    "id": "77b1e0384c6b729ee22f8bed",
+    "number": "T11",
+    "capacity": 6,
+    "minCapacity": 3,
+    "location": "Main Hall"
+  },
+  {
+    "id": "72963b0e4d3e9a1c0e511dfb",
+    "number": "T12",
+    "capacity": 6,
+    "minCapacity": 3,
+    "location": "Main Hall"
+  },
+  {
+    "id": "23ebc4f25602c7f295b23dce",
+    "number": "T13",
+    "capacity": 4,
+    "minCapacity": 2,
+    "location": "Terrace"
+  },
+  {
+    "id": "a6a1435edf5731b4e306e9cb",
+    "number": "T14",
+    "capacity": 4,
+    "minCapacity": 2,
+    "location": "Terrace"
+  },
+  {
+    "id": "b6520b04bbab202252b01bf3",
+    "number": "T15",
+    "capacity": 8,
+    "minCapacity": 5,
+    "location": "Private Room"
+  },
+  {
+    "id": "40c501ed19d8192de8f7c779",
+    "number": "T16",
+    "capacity": 12,
+    "minCapacity": 8,
+    "location": "Private Room"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Ember OS",
+    "slug": "ember-os-staff",
+    "scheme": "emberos",
+    "version": "0.1.0",
+    "orientation": "default",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#05060A",
+    "android": {
+      "package": "com.saffronember.staff",
+      "edgeToEdgeEnabled": true,
+      "adaptiveIcon": { "backgroundColor": "#05060A" }
+    },
+    "web": { "bundler": "metro", "output": "single" },
+    "plugins": ["expo-router", "expo-font"],
+    "experiments": { "typedRoutes": false }
+  }
+}

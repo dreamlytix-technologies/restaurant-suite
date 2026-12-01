@@ -1,0 +1,32 @@
+node_modules/
+dist/
+.next/
+.env
+.env.*
+!.env.example
+coverage/
+*.log
+
+# Expo / React Native
+.expo/
+.expo-shared/
+web-build/
+apps/staff/android/
+apps/staff/ios/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# builds / tooling
+*.tsbuildinfo
+next-env.d.ts
+.turbo/
+.vercel/
+
+# OS / editor
+desktop.ini
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
